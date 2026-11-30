@@ -1,4 +1,4 @@
-# Day – LegalGenie AI: Full-Stack Integration and AI-Powered Features
+# Day 30 – LegalGenie AI: Full-Stack Integration and AI-Powered Features
 
 **Project:** LegalGenie AI – Intelligent Legal Assistance Platform
 
