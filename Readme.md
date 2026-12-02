@@ -1,6 +1,6 @@
 #  Agentic AI with Python
 
-### 6-Week Training Program
+### 4-Week Training Program
 
 This repository contains my learning journey throughout the **Agentic AI with Python – 6-Week Training Program**. It serves as a collection of daily session notes, practical activities, and projects completed during the course.
 
